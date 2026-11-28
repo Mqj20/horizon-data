@@ -543,13 +543,13 @@
     },
     {
       "name": "TOD-البث-الخاص",
-      "packageLogo": "ضع الرابط هنا",
+      "packageLogo": "https://i.imgur.com/J9JKIxK.png",
       "channels": [
         {
           "name": "TOD",
-          "logo": "ضع هنا الرابط",
+          "logo": "",
           "streams": {
-            "HD": "ضع هنا الرابط مكان الرابط"
+            "HD": "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=1744960&extension=m3u8"
           }
         }
       ]
