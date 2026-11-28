@@ -27,9 +27,9 @@
       "overlay": {
         "url": "asset:hs_{n}.png",
         "pos": "tr",
-        "width": 16.5,
-        "mx": 3,
-        "my": 12
+        "width": 12.5,
+        "mx": 2,
+        "my": 8
       },
       "channels": [
         {
