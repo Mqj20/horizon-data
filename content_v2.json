@@ -7,8 +7,8 @@
     "apkUrl": "",
     "notes": "",
     "com.horizon.tv": {
-      "version": 29931390,
-      "minVersion": 29931390,
+      "version": 29923095,
+      "minVersion": 29923095,
       "apkUrl": "https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonTV.apk",
       "notes": "نسخة جديدة جاهزة، ثبّتها للمتابعة."
     },
@@ -27,9 +27,9 @@
       "overlay": {
         "url": "asset:hs_{n}.png",
         "pos": "tr",
-        "width": 12.5,
-        "mx": 2,
-        "my": 8
+        "width": 16.5,
+        "mx": 3,
+        "my": 12
       },
       "channels": [
         {
@@ -546,75 +546,10 @@
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "TOD 1",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
+          "name": "TOD",
+          "logo": "ضع هنا الرابط",
           "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms1&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "name": "TOD 2",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
-          "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms2&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "name": "TOD 3",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
-          "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms3&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "name": "TOD 4",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
-          "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms4&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "name": "TOD 5",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
-          "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms5&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "name": "TOD 6",
-          "logo": "https://i.imgur.com/J9JKIxK.png",
-          "streams": {
-            "HD": "https://ak-group.site/stream/tod-sport-resolver.php?id=ms6&k=117463"
-          },
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://player.majedfiles.site/",
-            "Origin": "https://player.majedfiles.site"
+            "HD": "ضع هنا الرابط مكان الرابط"
           }
         }
       ]
@@ -624,114 +559,242 @@
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "BEIN SPORT 1",
+          "name": "AR: BeIN SPORTS 1 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
           "streams": {
-            "AUTO": "https://balance.footballii.ir/hls2/bein1.m3u8",
-            "AUTO SA": "https://foxtv.sevenlive.shop/watch/FOXTV_CH7/stream.m3u8?sig=bd5f899407b45c1d9c75ab190d673b075397afa04c67396915205f19e60289a5",
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1427.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1313.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1529.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1316.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1319.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/179.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/177.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/178.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/265.ts",
-            "SD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash1sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash1hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash1fhd.m3u8|User-Agent=flash Player&Referer=flash tv1"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28242.m3u8"
+          }
         },
         {
-          "name": "BEIN SPORT 2",
+          "name": "AR: BeIN SPORTS 2 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
           "streams": {
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1430.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1430.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1538.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1325.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1328.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/184.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/180.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/181.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/266.ts",
-            "SD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash2sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash2hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash2fhd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "SD-FLASH-3": "https://wideiptv.mandoosports.workers.dev/liveflash3sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH-3": "https://wideiptv.mandoosports.workers.dev/liveflash3hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH-3": "https://wideiptv.mandoosports.workers.dev/liveflash3fhd.m3u8|User-Agent=flash Player&Referer=flash tv1"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28243.m3u8"
+          }
         },
         {
-          "name": "BEIN SPORT 3",
+          "name": "AR: BeIN SPORTS 3 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
           "streams": {
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1433.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1331.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1541.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1334.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1337.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/187.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/185.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/186.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/267.ts"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28244.m3u8"
+          }
         },
         {
-          "name": "BEIN SPORT 4",
+          "name": "AR: BeIN SPORTS 4 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
           "streams": {
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1448.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1340.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1544.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1343.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1346.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/191.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/189.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/190.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/268.ts",
-            "SD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash4sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash4hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash4fhd.m3u8|User-Agent=flash Player&Referer=flash tv1"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28245.m3u8"
+          }
         },
         {
-          "name": "BEIN SPORT 5",
+          "name": "AR: BeIN SPORTS 5 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
           "streams": {
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1451.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1349.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1547.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1571.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1355.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/202.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/200.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/201.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/269.ts",
-            "SD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash5sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash5hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash5fhd.m3u8|User-Agent=flash Player&Referer=flash tv1"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28246.m3u8"
+          }
         },
         {
-          "name": "BEIN SPORT 6",
+          "name": "AR: BeIN SPORTS 6 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
           "streams": {
-            "240": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1556.css|User-Agent=OSCARTV2021&Referer=",
-            "360": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1556.css|User-Agent=OSCARTV2021&Referer=",
-            "480": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1358.css|User-Agent=OSCARTV2021&Referer=",
-            "720": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1361.css|User-Agent=OSCARTV2021&Referer=",
-            "1080": "http://8fej388moht5ozissddghzdmmmf4co.quenzomarti.shop:8080/assets/res2/java2/1364.css|User-Agent=OSCARTV2021&Referer=",
-            "LOW": "http://startseven.tn:2052/live/09746171/15445345/211.ts",
-            "SD": "http://startseven.tn:2052/live/09746171/15445345/203.ts",
-            "HD": "http://startseven.tn:2052/live/09746171/15445345/209.ts",
-            "FHD": "http://startseven.tn:2052/live/09746171/15445345/270.ts",
-            "SD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash6sd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "HD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash6hd.m3u8|User-Agent=flash Player&Referer=flash tv1",
-            "FHD-FLASH": "https://wideiptv.mandoosports.workers.dev/liveflash56hd.m3u8|User-Agent=flash Player&Referer=flash tv1"
-          },
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28247.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 7 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28248.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 8 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78792.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 9 SD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78793.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 1 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78797.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 2 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78798.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 3 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78799.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 4 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78800.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 5 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78801.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 6 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78802.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 7 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78803.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 8 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78804.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 9 HD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78805.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 1 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28262.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 2 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28263.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 3 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28264.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 4 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28265.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 6 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28267.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 8 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78786.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 9 FHD",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78787.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 1 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217222.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 2 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217223.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 3 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217224.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 4 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217225.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 5 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217226.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 6 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217227.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 7 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217228.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 8 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217229.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 9 H 265",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217230.m3u8"
+          }
         }
       ]
     },
@@ -852,102 +915,255 @@
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "BEIN SPORTS 1",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "name": "beIN SPORTS SD 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275028.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275041.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275074.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275061.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275051.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233866.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 2",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "name": "beIN SPORTS SD 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275026.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275040.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275073.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275060.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275050.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233867.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 3",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "name": "beIN SPORTS SD 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275027.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275039.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275072.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275059.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275049.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233868.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 4",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png",
+          "name": "beIN SPORTS SD 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275025.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275038.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275071.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275058.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275048.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233869.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 5",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "name": "beIN SPORTS SD 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275024.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275037.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275070.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275057.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275047.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233870.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 6",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "name": "beIN SPORTS SD 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275023.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275036.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275069.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275056.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275046.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233871.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 7",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "name": "beIN SPORTS SD 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275022.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275035.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275068.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275055.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275045.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233872.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 8",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "name": "beIN SPORTS SD 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275021.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275034.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275067.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275054.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275044.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233873.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 9",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "name": "beIN SPORTS SD 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275020.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275033.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275066.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275053.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275043.m3u8"
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/269134.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233874.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233875.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233876.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233877.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233878.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233879.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233880.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233881.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS HD 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233882.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233883.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233884.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233885.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233886.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233887.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233888.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233889.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233890.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS FHD 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233891.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233903.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233904.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233905.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233906.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233907.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233908.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233909.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233910.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4K 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233911.m3u8"
           }
         }
       ]
@@ -1378,8 +1594,14 @@
           "name": "SOLO HDR (HLG)",
           "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
           "streams": {
-            "HDR (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239610.m3u8",
-            "HDR _ (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239611.m3u8"
+            "HDR (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239610.m3u8"
+          }
+        },
+        {
+          "name": "SOLO HDR _ (HLG)",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "HDR (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239611.m3u8"
           }
         }
       ]
