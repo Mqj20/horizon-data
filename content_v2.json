@@ -1,1 +1,2191 @@
-{"codeHashes":["670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf"],"app":{"version":2,"apkUrl":"","notes":"","com.horizon.tv":{"version":29923095,"minVersion":29923095,"apkUrl":"https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonTV.apk","notes":"نسخة جديدة جاهزة، ثبّتها للمتابعة."},"com.horizon.gt":{"version":29928610,"minVersion":29928610,"apkUrl":"https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonGT.apk","notes":"نسخة جديدة جاهزة، ثبّتها للمتابعة."}},"channels":[{"name":"HorizonTV Sport","packageLogo":"ضع الرابط هنا","logo":"asset:hs_logo_{n}.png","overlay":{"url":"asset:hs_{n}.png","pos":"tr","width":16.5,"mx":3,"my":12},"channels":[{"name":"BEIN SPORTS 1","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437338.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437356.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437347.m3u8","5K UHD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437357.m3u8"}},{"name":"BEIN SPORTS 2","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437337.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437355.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437346.m3u8"}},{"name":"BEIN SPORTS 3","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437336.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437354.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437345.m3u8"}},{"name":"BEIN SPORTS 4","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437335.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437353.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437344.m3u8"}},{"name":"BEIN SPORTS 5","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437334.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437352.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437343.m3u8"}},{"name":"BEIN SPORTS 6","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437333.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437351.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437342.m3u8"}},{"name":"BEIN SPORTS 7","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437332.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437350.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437341.m3u8"}},{"name":"BEIN SPORTS 8","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437331.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437349.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437340.m3u8"}},{"name":"BEIN SPORTS 9","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png","streams":{"4K":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437330.m3u8","RAW":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437348.m3u8","HD":"http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437339.m3u8"}}]},{"name":"Entertainment from HorizonTV","packageLogo":"ضع الرابط هنا","logo":"asset:he_logo_{n}.png","overlay":{"url":"asset:he_{n}.png","pos":"tr","width":16.5,"mx":3,"my":12},"channels":[{"name":"DRAMA","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834408.m3u8"}},{"name":"MOVIES","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834406.m3u8"}},{"name":"ACTION","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834404.m3u8"}},{"name":"COMDEY","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834403.m3u8"}},{"name":"TURKEY","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834400.m3u8"}},{"name":"حريم سلطان","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834399.m3u8"}},{"name":"وادي ذئاب","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834397.m3u8"}},{"name":"حفرة","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834396.m3u8"}},{"name":"باب الحارة","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834395.m3u8"}},{"name":"مسلسلات سورية","streams":{"HD":"http://000000118730.shop/live/5987441942/3275942594/834394.m3u8"}}]},{"name":"BEIN ENTERTAINMENT","packageLogo":"ضع الرابط هنا","logo":"asset:he_logo_{n}.png","overlay":{"url":"asset:he_{n}.png","pos":"tr","width":16.5,"mx":3,"my":12},"channels":[{"name":"BEIN","logo":"https://go4.pw/ARABE/BEIN1.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1388357.m3u8","UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226644.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226645.m3u8"}},{"name":"BEIN MOVIES 1","logo":"https://go4.pw/ARABE/BEIN_MOVIES1.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348401.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27974.m3u8"}},{"name":"BEIN MOVIES 2","logo":"https://go4.pw/ARABE/BEIN_MOVIES2.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348402.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27973.m3u8"}},{"name":"BEIN MOVIES 3","logo":"https://go4.pw/ARABE/BEIN_MOVIES3.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348403.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27972.m3u8"}},{"name":"BEIN MOVIES 4","logo":"https://go4.pw/ARABE/BEIN_MOVIES4.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348404.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27971.m3u8"}},{"name":"BEIN SERIES 1","logo":"https://go4.pw/ARABE/BEIN_SERIES_1.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348405.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27969.m3u8"}},{"name":"BEIN SERIES 2","logo":"https://go4.pw/ARABE/BEIN_SERIES_1.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348406.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27968.m3u8"}},{"name":"BEIN DRAMA","logo":"https://go4.pw/ARABE/BEIN_DRAMA_1.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348407.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27967.m3u8"}},{"name":"BEIN STAR MOVIES","logo":"https://go4.pw/BEIN/starmovies.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348408.m3u8","HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348416.m3u8"}},{"name":"BEIN ACTION","logo":"https://go4.pw/ARABE/BEIN_SPORTS_GLOBAL.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348409.m3u8"}},{"name":"BEIN BARAEAM","logo":"https://go4.pw/BEIN/BARAEAM.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348412.m3u8"}},{"name":"BEIN JEEM","logo":"https://go4.pw/ARABE/JEEM KIDS.png","streams":{"4K":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348413.m3u8"}},{"name":"BEIN CARTOONITO","logo":"https://go4.pw/EUROPE/FRANCE/CARTOONITO_FHD.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348418.m3u8"}},{"name":"BEIN FOX ACTION MOVIES","logo":"https://go4.pw/ARABE/FOXACTIONMOVIES.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27948.m3u8"}},{"name":"BEIN BOX OFFICE 1","logo":"https://go4.pw/ARABE/BEIN_BOX_OFFICE1.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/312491.m3u8"}},{"name":"BEIN BOX OFFICE 2","logo":"https://go4.pw/ARABE/BEIN_BOX_OFFICE2.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/312492.m3u8"}},{"name":"BEIN GOURMET","logo":"https://go4.pw/ARABE/BEIN_GOURMET.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27965.m3u8"}},{"name":"BEIN BBC EARTH","logo":"https://go4.pw/ARABE/BEIN_BBC_EARTH.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226343.m3u8"}},{"name":"BEIN DISCOVERY FAMILY","logo":"https://go4.pw/ARABE/BEIN_DISCOVERY_FAMILY.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224819.m3u8"}},{"name":"BEIN DREAM WORK","logo":"https://go4.pw/ARABE/BEIN_DREAM_WORK.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224817.m3u8"}},{"name":"BEIN FOOD NETWORK","logo":"https://go4.pw/ARABE/BEIN_FOOD_NETWORK.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224814.m3u8"}},{"name":"BEIN HGTV","logo":"https://go4.pw/ARABE/BEIN_HGTV.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224816.m3u8"}},{"name":"BEIN TRAVEL","logo":"https://go4.pw/ARABE/BEIN_TRAVEL.png","streams":{"HD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224815.m3u8"}},{"name":"BEIN OD 1 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224820.m3u8"}},{"name":"BEIN OD 2 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224821.m3u8"}},{"name":"BEIN OD 3 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224822.m3u8"}},{"name":"BEIN OD 6 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224825.m3u8"}},{"name":"BEIN OD 7 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224826.m3u8"}},{"name":"BEIN OD 8 MOVIES","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224827.m3u8"}},{"name":"BEIN OD 1 KIDS","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224832.m3u8"}},{"name":"BEIN OD 2 KIDS","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224833.m3u8"}},{"name":"BEIN OD 3 KIDS","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224834.m3u8"}},{"name":"BEIN OD 2023 1","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224828.m3u8"}},{"name":"BEIN OD 2023 2","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224829.m3u8"}},{"name":"BEIN OD 2023 3","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224830.m3u8"}},{"name":"BEIN OD 2023 4","logo":"https://go4.pw/ARABE/odbein.png","streams":{"UHD":"http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224831.m3u8"}}]},{"name":"Bein-Ostora","packageLogo":"ضع الرابط هنا","channels":[{"name":"بي ان سبورت 1","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4111&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"},{"name":"بي ان سبورت 2","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4113&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"},{"name":"بي ان سبورت 3","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4115&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"},{"name":"بي ان سبورت 4","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4119&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"},{"name":"بي ان سبورت 5","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4123&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"},{"name":"بي ان سبورت 6","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4126&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"},{"name":"بي ان سبورت 7","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4127&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"},{"name":"بي ان سبورت 8","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=4965&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"},{"name":"بي ان سبورت 9","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=3961&cat=332"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"},{"name":"بي ان سبورت اتش دي","streams":{"HD":"https://abody.optikl.ink/osa/main.php?id=87509&cat=332"}}]},{"name":"TOD-البث-الخاص","packageLogo":"https://i.imgur.com/J9JKIxK.png","channels":[{"name":"TOD","logo":"","streams":{"HD":"http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=1744960&extension=m3u8"}}]},{"name":"bein sport - VIP","packageLogo":"ضع الرابط هنا","channels":[{"name":"AR: BeIN SPORTS 1","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28242.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78797.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28262.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217222.m3u8"}},{"name":"AR: BeIN SPORTS 2","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28243.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78798.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28263.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217223.m3u8"}},{"name":"AR: BeIN SPORTS 3","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28244.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78799.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28264.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217224.m3u8"}},{"name":"AR: BeIN SPORTS 4","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28245.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78800.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28265.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217225.m3u8"}},{"name":"AR: BeIN SPORTS 5","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28246.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78801.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217226.m3u8"}},{"name":"AR: BeIN SPORTS 6","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28247.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78802.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28267.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217227.m3u8"}},{"name":"AR: BeIN SPORTS 7","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28248.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78803.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217228.m3u8"}},{"name":"AR: BeIN SPORTS 8","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78792.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78804.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78786.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217229.m3u8"}},{"name":"AR: BeIN SPORTS 9","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78793.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78805.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78787.m3u8","H265":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217230.m3u8"}}]},{"name":"beIN SPORTS Family","packageLogo":"ضع الرابط هنا","channels":[{"name":"BeIN Sports News","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_News.png","streams":{"SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017006.m3u8"}},{"name":"BeIN Sports 1","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016994.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017103.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017030.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017116.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017026.m3u8"}},{"name":"BeIN Sports 2","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016995.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017102.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017031.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017115.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017025.m3u8"}},{"name":"BeIN Sports 3","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016996.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017101.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017033.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017114.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017012.m3u8"}},{"name":"BeIN Sports 4","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016997.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017100.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017035.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017113.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017014.m3u8"}},{"name":"BeIN Sports 5","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016998.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017099.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017036.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017112.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017118.m3u8"}},{"name":"BeIN Sports 6","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016999.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017098.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017037.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017111.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017017.m3u8"}},{"name":"BeIN Sports 7","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017001.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017097.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017038.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017110.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017019.m3u8"}},{"name":"BeIN Sports 8","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017002.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017096.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017039.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017109.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017021.m3u8"}},{"name":"BeIN Sports 9","logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png","streams":{"LOW":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017003.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017095.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017041.m3u8","FHD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017117.m3u8","4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017023.m3u8"}}]},{"name":"Bein sport أنترنت ألابراج 🗼","packageLogo":"ضع الرابط هنا","channels":[{"name":"beIN SPORTS 1","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233866.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233874.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233883.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233903.m3u8"}},{"name":"beIN SPORTS 2","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233867.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233875.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233884.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233904.m3u8"}},{"name":"beIN SPORTS 3","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233868.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233876.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233885.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233905.m3u8"}},{"name":"beIN SPORTS 4","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233869.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233877.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233886.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233906.m3u8"}},{"name":"beIN SPORTS 5","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233870.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233878.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233887.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233907.m3u8"}},{"name":"beIN SPORTS 6","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233871.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233879.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233888.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233908.m3u8"}},{"name":"beIN SPORTS 7","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233872.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233880.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233889.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233909.m3u8"}},{"name":"beIN SPORTS 8","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233873.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233881.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233890.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233910.m3u8"}},{"name":"beIN SPORTS 9","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/269134.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233882.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233891.m3u8","4K":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233911.m3u8"}}]},{"name":"Bein Sport S-8K","packageLogo":"ضع الرابط هنا","channels":[{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png","name":"┃AR┃ BEIN SPORTS 1","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242283.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985045.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png","name":"┃AR┃ BEIN SPORTS 2","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242282.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985046.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png","name":"┃AR┃ BEIN SPORTS 3","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242281.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985047.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png","name":"┃AR┃ BEIN SPORTS 4","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242280.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985048.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png","name":"┃AR┃ BEIN SPORTS 5","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242279.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985049.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png","name":"┃AR┃ BEIN SPORTS 6","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242278.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985050.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png","name":"┃AR┃ BEIN SPORTS 7","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242277.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985051.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png","name":"┃AR┃ BEIN SPORTS 8","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242276.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985052.m3u8"}},{"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png","name":"┃AR┃ BEIN SPORTS 9","streams":{"Server 1":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242275.m3u8","Server 2":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985053.m3u8"}}]},{"name":"Bein Sport S-AP","packageLogo":"ضع الرابط هنا","channels":[{"name":"BEIN SPORTS 1","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985127.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985161.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985188.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"},{"name":"BEIN SPORTS 2","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985128.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985162.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985189.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"},{"name":"BEIN SPORTS 3","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985129.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985163.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985190.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"},{"name":"BEIN SPORTS 4","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985130.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985164.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985191.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"},{"name":"BEIN SPORTS 5","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985131.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985165.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985192.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"},{"name":"BEIN SPORTS 6","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985132.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985166.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985193.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"},{"name":"BEIN SPORTS 7","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985133.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985167.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985194.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"},{"name":"BEIN SPORTS 8","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985134.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985168.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985195.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"},{"name":"BEIN SPORTS 9","streams":{"4K":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985135.m3u8","HD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985169.m3u8","SD":"http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985196.m3u8"},"logo":"http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"}]},{"name":"Alwan","packageLogo":"ضع الرابط هنا","logo":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgft-YbBVKfryJ7vDB1a_D4viDP2EIPYV6mLGhZoz6sJDtdAdtpMU4RWbMFCV0BSbplVgU-eY3IavwxxjIHlvwpi97WnaEFqZ0_WSXkPvp4x8GjRe_EE9km6qx1ru7qE0i9WL0uGcePJgxVrDfsFUpj1drc0nvaThw0jX6s-GBLpmd1fFpnuop82VoRtdQv/s400/alwan.png","channels":[{"name":"Alwan Sport 1","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738894.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738881.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738875.m3u8"}},{"name":"Alwan Sport 2","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738893.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738880.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738874.m3u8"}},{"name":"Alwan Sport 3","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738892.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738879.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738873.m3u8"}},{"name":"Alwan Sport 4","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738891.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738878.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738872.m3u8"}},{"name":"Alwan Sport 5","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738890.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738877.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738871.m3u8"}},{"name":"Alwan Sport 6","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738889.m3u8","HD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738876.m3u8","SD":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738870.m3u8"}},{"name":"Alwan Sport 7","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738888.m3u8"}},{"name":"Alwan Sport 8","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738887.m3u8"}},{"name":"Alwan Sport 9","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738886.m3u8"}},{"name":"Alwan Sport 10","logo":"https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738885.m3u8"}},{"name":"Alwan WWE","logo":"https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738882.m3u8"}},{"name":"Alwan UFC","logo":"https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738884.m3u8"}},{"name":"Alwan F1","logo":"https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738883.m3u8"}},{"name":"Alwan Aflam 1","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738869.m3u8"}},{"name":"Alwan Aflam 2","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738868.m3u8"}},{"name":"Alwan Aflam 3","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738867.m3u8"}},{"name":"Alwan Aflam 4","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738866.m3u8"}},{"name":"Alwan Aghani","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738861.m3u8"}},{"name":"Alwan Alwathaeqye","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738864.m3u8"}},{"name":"Alwan Anime","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738857.m3u8"}},{"name":"Alwan Atfal","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738863.m3u8"}},{"name":"Alwan Bollywood","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738860.m3u8"}},{"name":"Alwan Korea","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738859.m3u8"}},{"name":"Alwan Mosalsalat","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738862.m3u8"}},{"name":"Alwan Mosalsalat+","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738858.m3u8"}},{"name":"Alwan Turkey","logo":"https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png","streams":{"4K":"http://beta.smart-demo.xyz:80/live/0273638y/be864848/738865.m3u8"}}]},{"name":"Kurd Sport","packageLogo":"https://thumbs.dreamstime.com/b/flag-kurdistan-flag-kurdistan-illustration-grunge-style-154455977.jpg","logo":"https://thumbs.dreamstime.com/b/flag-kurdistan-flag-kurdistan-illustration-grunge-style-154455977.jpg","channels":[{"name":"AVA Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752032.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752031.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/AVA_Sport.png"},{"name":"Duhok Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321358.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/987104.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/Duhok_Sport.png"},{"name":"NRT Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/207166.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752090.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/NRT_SPORT.png"},{"name":"Reng Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/108463.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/106139.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/Rang_Sport.png"},{"name":"Kurdistan Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/74767.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/398946.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/kurdistan_sport.png"},{"name":"ASO Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/108471.m3u8","HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/106144.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/Aso_Sport.png"},{"name":"MMN Sport","streams":{"HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/33300.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/MMN.png"},{"name":"MTV Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/717388.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/M_Sport.png"},{"name":"Dasinya Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321354.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/Dasinya_Sport.png"},{"name":"Sima Sport","streams":{"4K":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321395.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/Sima_Sport.png"},{"name":"Zaxo Sport","streams":{"HD":"http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/427838.m3u8"},"logo":"https://familyappstore.com/uploads/family/kurdish_sport/ZAXO_Sport.png"}]},{"name":"Solo Sport","packageLogo":"ضع الرابط هنا","channels":[{"name":"SOLO 1","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238265.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238273.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238281.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238289.m3u8"}},{"name":"SOLO 2","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238266.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238274.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238282.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238290.m3u8"}},{"name":"SOLO 3","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238267.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238275.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238283.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238291.m3u8"}},{"name":"SOLO 4","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238268.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238276.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238284.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238292.m3u8"}},{"name":"SOLO 5","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"SD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238269.m3u8","HD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238277.m3u8","FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238285.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238293.m3u8"}},{"name":"SOLO F1","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238286.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238294.m3u8"}},{"name":"SOLO WWE","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238288.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238296.m3u8"}},{"name":"SOLO UFC","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"FHD":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238287.m3u8","HEVC":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238295.m3u8"}},{"name":"SOLO HDR (HLG)","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"HDR (HLG)":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239610.m3u8"}},{"name":"SOLO HDR _ (HLG)","logo":"http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png","streams":{"HDR (HLG)":"http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239611.m3u8"}}]},{"name":"Fajr Channels","packageLogo":"ضع الرابط هنا","channels":[{"name":"الفجر 1","streams":{"HD":"http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/70414"}},{"name":"الفجر 2","streams":{"HD":"http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/70416"}},{"name":"الفجر 3","streams":{"HD":"http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148174"}},{"name":"الفجر 4","streams":{"HD":"http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148178"}},{"name":"الفجر 5","streams":{"HD":"http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148175"}}]},{"name":"Thmanyah","packageLogo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","channels":[{"name":"Thmanyah 1","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217882.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217879.m3u8"}},{"name":"Thmanyah 2","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217883.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217880.m3u8"}},{"name":"Thmanyah 3","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217884.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217881.m3u8"}},{"name":"Thmanyah 4","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240708.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240712.m3u8"}},{"name":"Thmanyah 5","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240709.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240713.m3u8"}},{"name":"Thmanyah 6","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240710.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240714.m3u8"}},{"name":"Thmanyah 7","logo":"https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg","streams":{"720":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240711.m3u8","1080":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240715.m3u8"}}]},{"name":"الدوري الإيطالي+الألماني","packageLogo":"ضع الرابط هنا","channels":[{"name":"StarzPlay Sports 1","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363674.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363647.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363677.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"},{"name":"StarzPlay Sports 2","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363675.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363648.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363678.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"},{"name":"StarzPlay Sports 3","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/398662.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/363649.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"},{"name":"Shasha Sport 1","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/933626.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/933627.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/933628.m3u8"},"logo":"https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"},{"name":"Shasha Sport 2","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/934200.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/934201.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/934202.m3u8"},"logo":"https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"},{"name":"Shasha Sport 3","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/969586.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/969587.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/969588.m3u8"},"logo":"https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"},{"name":"AD Sport Asia 1","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/368743.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/368744.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/372058.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/AD_Sport_ASIA_1.png"},{"name":"AD Sport Asia 2","streams":{"4K":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/368745.m3u8","HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/368746.m3u8","SD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/372059.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/AD_Sport_ASIA_2.png"},{"name":"StarzPlay CRLife 1","streams":{"HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/392242.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/Starzplay_CRlife_1.png"},{"name":"StarzPlay CRLife 2","streams":{"HD":"http://familysmarttv.com:8080/live/36166307747410/35868825286763/392244.m3u8"},"logo":"https://safiafamily.com/uploads/family/starzPlay/Starzplay_CRlife_2.png"},{"name":"Bundesliga Shahid 1","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217887.m3u8"}},{"name":"Bundesliga Shahid 2","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217888.m3u8"}},{"name":"Bundesliga Shahid 3","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217889.m3u8"}},{"name":"Bundesliga Shahid 4","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217890.m3u8"}},{"name":"Bundesliga Shahid 5","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217892.m3u8"}},{"name":"Bundesliga Shahid 6","logo":"http://img.paliptv.com/pic.israel/11/Bundesliga.png","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217893.m3u8"}}]},{"name":"MBC GROUP","packageLogo":"ضع الرابط هنا","channels":[{"name":"MBC 1","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215470.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215483.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad75925075.jpg"},{"name":"MBC 2","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215471.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215484.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad7caada74.jpg"},{"name":"MBC 3","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215472.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215485.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad7e28814b.jpg"},{"name":"MBC 4","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215473.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215486.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad7f3c7f4c.jpg"},{"name":"MBC 5","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215474.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215487.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad80d20f00.jpg"},{"name":"MBC Masr Drama","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215498.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad838ceeab.jpg"},{"name":"MBC DRAMA","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215475.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215488.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad838ceeab.jpg"},{"name":"MBC ACTION","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215476.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215489.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad826e3b4f.jpg"},{"name":"MBC MASR 1","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215477.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215490.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad84caa46f.jpg"},{"name":"MBC MASR 2","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215478.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215491.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad85ea2ca4.jpg"},{"name":"MBC IRAQ","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215479.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215492.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad87613c03.jpg"},{"name":"MBC DRAMA+","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215480.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215493.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad8894245f.jpg"},{"name":"MBC Variety","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215481.m3u8","FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215494.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad8d1acc73.jpg"},{"name":"MBC MAX","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215482.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/67dad8a272a0a.jpg"},{"name":"MBC Bollywood","streams":{"FHD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215495.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/68e1015438f13.jpg"},{"name":"MBC FM","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215496.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b67500c53.jpg"},{"name":"MBC ELIFE","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215497.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b6a413bb3.jpg"},{"name":"Rotana Aflam +","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215500.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b6ebd12fc.jpg"},{"name":"Rotana M+","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215501.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b700a320c.jpg"},{"name":"Rotana Kids","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215502.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b715520eb.jpg"},{"name":"Rotana +","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215503.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b73bc4764.jpg"},{"name":"Rotana Cinema +US","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215504.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b752a7960.jpg"},{"name":"Rotana Cinema +FR","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215505.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b752a7960.jpg"},{"name":"Diseny","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215506.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b7713a001.jpg"},{"name":"Diseny Jr","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215507.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6bb0f45515.jpg"},{"name":"STC SPORT 1","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215508.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"STC SPORT 2","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215509.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"STC TV Cinema","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215510.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"Stc Kids","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215511.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"STC Family","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215512.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"STC Drama","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215513.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"},{"name":"Reel PX Action","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215514.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"},{"name":"Reel PX Family","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215515.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"},{"name":"Reel PX UNLIMITED","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215516.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"},{"name":"Nature Time","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215517.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6bab958fd9.jpg"},{"name":"TIJI","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215518.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6baa80d256.jpg"},{"name":"GULI BIL ARABIC","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215519.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6ba8fd4633.jpg"},{"name":"FilmBox ART HOUSE","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215520.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6ba7a973fd.jpg"},{"name":"Asili Wahasri","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215521.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6ba652694a.jpg"},{"name":"FIGHT NETWORK","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215522.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6ba499d719.jpg"},{"name":"FIGHT BOX","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215523.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6ba2e73ff3.jpg"},{"name":"360 Tunebox","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215524.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b9fe32c57.jpg"},{"name":"Top Gear","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215525.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b9df42a35.jpg"},{"name":"TDC","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215526.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b9ce7bdb4.jpg"},{"name":"ZooMoo","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215527.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b9883f75b.jpg"},{"name":"Gametoon","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215528.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b972dedab.jpg"},{"name":"Motorvision","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215529.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b95236a4f.jpg"},{"name":"Thaqafeyyah","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215530.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b92628393.jpg"},{"name":"TRACE URBAN","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215531.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b90c25e80.jpg"},{"name":"TRACE Sport Stars","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215532.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b8f84f135.jpg"},{"name":"Asharq Documentary","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215533.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b8dc90374.jpg"},{"name":"AWE","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215534.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b8c4a3c1f.jpg"},{"name":"Fashiontv","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215535.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b8b247795.jpg"},{"name":"HORSE","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215536.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b89c3d95f.jpg"},{"name":"Travel Xp","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215537.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b88b50d1f.jpg"},{"name":"Insighttv","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215538.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b875ad092.jpg"},{"name":"Duck","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215539.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b860058f5.jpg"},{"name":"Thekhayal","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215540.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b84bae5a2.jpg"},{"name":"DRAMA","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215541.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b8324b869.jpg"},{"name":"StarzPlay Series","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215542.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"},{"name":"StarzPlay Crime","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215543.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"},{"name":"StarzPlay Comedy","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215544.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"},{"name":"StarzPlay Action","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215545.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"},{"name":"ADB","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215546.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b7f8e0a22.jpg"},{"name":"24 SPORT KSA","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215547.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b7b9d9ee9.jpg"},{"name":"Smart Zone","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215548.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b7aa950af.jpg"},{"name":"Kidz Zone Max","streams":{"HD":"http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215549.m3u8"},"logo":"http://img.paliptv.com/logo/uploads/66f6b797731e7.jpg"}]}],"movies":[],"series":[{"name":"ليل البنفسج","items":[{"name":"ليل البنفسج","seasons":[{"name":"الموسم الثاني","episodes":[{"name":"الحلقة الأولى - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E01.mp4"},{"name":"الحلقة الثانية - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E02.mp4"},{"name":"الحلقة الثالثة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E03.mp4"},{"name":"الحلقة الرابعة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E04.mp4"},{"name":"الحلقة الخامسة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E05.mp4"},{"name":"الحلقة السادسة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E06.mp4"},{"name":"الحلقة السابعة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E07.mp4"},{"name":"الحلقة الثامنة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E08.mp4"},{"name":"الحلقة التاسعة - الموسم الثاني","url":"http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E09.mp4"}]}]}]}],"matches":[],"xtream":{"name":"Xtream 1","enabled":true,"url":"http://1.sharkpro.ink:80","username":"6470135317","password":"2880249323"},"xtreams":[]}
+{
+  "codeHashes": [
+    "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf"
+  ],
+  "app": {
+    "version": 2,
+    "apkUrl": "",
+    "notes": "",
+    "com.horizon.tv": {
+      "version": 29931787,
+      "minVersion": 29931787,
+      "apkUrl": "https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonTV.apk",
+      "notes": "نسخة جديدة جاهزة، ثبّتها للمتابعة."
+    },
+    "com.horizon.gt": {
+      "version": 29928610,
+      "minVersion": 29928610,
+      "apkUrl": "https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonGT.apk",
+      "notes": "نسخة جديدة جاهزة، ثبّتها للمتابعة."
+    }
+  },
+  "channels": [
+    {
+      "name": "HorizonTV Sport",
+      "packageLogo": "ضع الرابط هنا",
+      "logo": "asset:hs_logo_{n}.png",
+      "overlay": {
+        "url": "asset:hs_{n}.png",
+        "pos": "tr",
+        "width": 16.5,
+        "mx": 3,
+        "my": 12
+      },
+      "channels": [
+        {
+          "name": "BEIN SPORTS 1",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437338.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437356.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437347.m3u8",
+            "5K UHD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437357.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 2",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437337.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437355.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437346.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 3",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437336.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437354.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437345.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 4",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437335.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437353.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437344.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 5",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437334.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437352.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437343.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 6",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437333.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437351.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437342.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 7",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437332.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437350.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437341.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 8",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437331.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437349.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437340.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SPORTS 9",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "streams": {
+            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437330.m3u8",
+            "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437348.m3u8",
+            "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437339.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Entertainment from HorizonTV",
+      "packageLogo": "ضع الرابط هنا",
+      "logo": "asset:he_logo_{n}.png",
+      "overlay": {
+        "url": "asset:he_{n}.png",
+        "pos": "tr",
+        "width": 16.5,
+        "mx": 3,
+        "my": 12
+      },
+      "channels": [
+        {
+          "name": "DRAMA",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834408.m3u8"
+          }
+        },
+        {
+          "name": "MOVIES",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834406.m3u8"
+          }
+        },
+        {
+          "name": "ACTION",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834404.m3u8"
+          }
+        },
+        {
+          "name": "COMDEY",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834403.m3u8"
+          }
+        },
+        {
+          "name": "TURKEY",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834400.m3u8"
+          }
+        },
+        {
+          "name": "حريم سلطان",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834399.m3u8"
+          }
+        },
+        {
+          "name": "وادي ذئاب",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834397.m3u8"
+          }
+        },
+        {
+          "name": "حفرة",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834396.m3u8"
+          }
+        },
+        {
+          "name": "باب الحارة",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834395.m3u8"
+          }
+        },
+        {
+          "name": "مسلسلات سورية",
+          "streams": {
+            "HD": "http://000000118730.shop/live/5987441942/3275942594/834394.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "BEIN ENTERTAINMENT",
+      "packageLogo": "ضع الرابط هنا",
+      "logo": "asset:he_logo_{n}.png",
+      "overlay": {
+        "url": "asset:he_{n}.png",
+        "pos": "tr",
+        "width": 16.5,
+        "mx": 3,
+        "my": 12
+      },
+      "channels": [
+        {
+          "name": "BEIN",
+          "logo": "https://go4.pw/ARABE/BEIN1.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1388357.m3u8",
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226644.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226645.m3u8"
+          }
+        },
+        {
+          "name": "BEIN MOVIES 1",
+          "logo": "https://go4.pw/ARABE/BEIN_MOVIES1.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348401.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27974.m3u8"
+          }
+        },
+        {
+          "name": "BEIN MOVIES 2",
+          "logo": "https://go4.pw/ARABE/BEIN_MOVIES2.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348402.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27973.m3u8"
+          }
+        },
+        {
+          "name": "BEIN MOVIES 3",
+          "logo": "https://go4.pw/ARABE/BEIN_MOVIES3.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348403.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27972.m3u8"
+          }
+        },
+        {
+          "name": "BEIN MOVIES 4",
+          "logo": "https://go4.pw/ARABE/BEIN_MOVIES4.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348404.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27971.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SERIES 1",
+          "logo": "https://go4.pw/ARABE/BEIN_SERIES_1.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348405.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27969.m3u8"
+          }
+        },
+        {
+          "name": "BEIN SERIES 2",
+          "logo": "https://go4.pw/ARABE/BEIN_SERIES_1.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348406.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27968.m3u8"
+          }
+        },
+        {
+          "name": "BEIN DRAMA",
+          "logo": "https://go4.pw/ARABE/BEIN_DRAMA_1.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348407.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27967.m3u8"
+          }
+        },
+        {
+          "name": "BEIN STAR MOVIES",
+          "logo": "https://go4.pw/BEIN/starmovies.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348408.m3u8",
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348416.m3u8"
+          }
+        },
+        {
+          "name": "BEIN ACTION",
+          "logo": "https://go4.pw/ARABE/BEIN_SPORTS_GLOBAL.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348409.m3u8"
+          }
+        },
+        {
+          "name": "BEIN BARAEAM",
+          "logo": "https://go4.pw/BEIN/BARAEAM.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348412.m3u8"
+          }
+        },
+        {
+          "name": "BEIN JEEM",
+          "logo": "https://go4.pw/ARABE/JEEM KIDS.png",
+          "streams": {
+            "4K": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348413.m3u8"
+          }
+        },
+        {
+          "name": "BEIN CARTOONITO",
+          "logo": "https://go4.pw/EUROPE/FRANCE/CARTOONITO_FHD.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1348418.m3u8"
+          }
+        },
+        {
+          "name": "BEIN FOX ACTION MOVIES",
+          "logo": "https://go4.pw/ARABE/FOXACTIONMOVIES.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27948.m3u8"
+          }
+        },
+        {
+          "name": "BEIN BOX OFFICE 1",
+          "logo": "https://go4.pw/ARABE/BEIN_BOX_OFFICE1.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/312491.m3u8"
+          }
+        },
+        {
+          "name": "BEIN BOX OFFICE 2",
+          "logo": "https://go4.pw/ARABE/BEIN_BOX_OFFICE2.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/312492.m3u8"
+          }
+        },
+        {
+          "name": "BEIN GOURMET",
+          "logo": "https://go4.pw/ARABE/BEIN_GOURMET.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/27965.m3u8"
+          }
+        },
+        {
+          "name": "BEIN BBC EARTH",
+          "logo": "https://go4.pw/ARABE/BEIN_BBC_EARTH.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1226343.m3u8"
+          }
+        },
+        {
+          "name": "BEIN DISCOVERY FAMILY",
+          "logo": "https://go4.pw/ARABE/BEIN_DISCOVERY_FAMILY.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224819.m3u8"
+          }
+        },
+        {
+          "name": "BEIN DREAM WORK",
+          "logo": "https://go4.pw/ARABE/BEIN_DREAM_WORK.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224817.m3u8"
+          }
+        },
+        {
+          "name": "BEIN FOOD NETWORK",
+          "logo": "https://go4.pw/ARABE/BEIN_FOOD_NETWORK.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224814.m3u8"
+          }
+        },
+        {
+          "name": "BEIN HGTV",
+          "logo": "https://go4.pw/ARABE/BEIN_HGTV.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224816.m3u8"
+          }
+        },
+        {
+          "name": "BEIN TRAVEL",
+          "logo": "https://go4.pw/ARABE/BEIN_TRAVEL.png",
+          "streams": {
+            "HD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224815.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 1 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224820.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224821.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 3 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224822.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 6 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224825.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 7 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224826.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 8 MOVIES",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224827.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 1 KIDS",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224832.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2 KIDS",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224833.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 3 KIDS",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224834.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2023 1",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224828.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2023 2",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224829.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2023 3",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224830.m3u8"
+          }
+        },
+        {
+          "name": "BEIN OD 2023 4",
+          "logo": "https://go4.pw/ARABE/odbein.png",
+          "streams": {
+            "UHD": "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/1224831.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bein-Ostora",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "بي ان سبورت 1",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4111&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
+        },
+        {
+          "name": "بي ان سبورت 2",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4113&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
+        },
+        {
+          "name": "بي ان سبورت 3",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4115&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
+        },
+        {
+          "name": "بي ان سبورت 4",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4119&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
+        },
+        {
+          "name": "بي ان سبورت 5",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4123&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
+        },
+        {
+          "name": "بي ان سبورت 6",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4126&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
+        },
+        {
+          "name": "بي ان سبورت 7",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4127&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"
+        },
+        {
+          "name": "بي ان سبورت 8",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=4965&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"
+        },
+        {
+          "name": "بي ان سبورت 9",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=3961&cat=332"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"
+        },
+        {
+          "name": "بي ان سبورت اتش دي",
+          "streams": {
+            "HD": "https://abody.optikl.ink/osa/main.php?id=87509&cat=332"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TOD-البث-الخاص",
+      "packageLogo": "https://i.imgur.com/J9JKIxK.png",
+      "channels": [
+        {
+          "name": "TOD",
+          "logo": "",
+          "streams": {
+            "HD": "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=1744960&extension=m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bein sport - VIP",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "AR: BeIN SPORTS 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28242.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78797.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28262.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217222.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28243.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78798.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28263.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217223.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28244.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78799.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28264.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217224.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28245.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78800.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28265.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217225.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28246.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78801.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217226.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28247.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78802.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28267.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217227.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/28248.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78803.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217228.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78792.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78804.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78786.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217229.m3u8"
+          }
+        },
+        {
+          "name": "AR: BeIN SPORTS 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78793.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78805.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/78787.m3u8",
+            "H265": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/217230.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "beIN SPORTS Family",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "BeIN Sports News",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_News.png",
+          "streams": {
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017006.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 1",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016994.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017103.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017030.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017116.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017026.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 2",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016995.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017102.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017031.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017115.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017025.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 3",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016996.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017101.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017033.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017114.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017012.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 4",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016997.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017100.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017035.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017113.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017014.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 5",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016998.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017099.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017036.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017112.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017118.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 6",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016999.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017098.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017037.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017111.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017017.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 7",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017001.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017097.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017038.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017110.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017019.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 8",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017002.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017096.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017039.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017109.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017021.m3u8"
+          }
+        },
+        {
+          "name": "BeIN Sports 9",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "streams": {
+            "LOW": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017003.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017095.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017041.m3u8",
+            "FHD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017117.m3u8",
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017023.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bein sport أنترنت ألابراج 🗼",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "beIN SPORTS 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.1.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233866.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233874.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233883.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233903.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.2.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233867.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233875.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233884.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233904.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.3.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233868.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233876.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233885.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233905.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.4.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233869.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233877.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233886.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233906.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.5.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233870.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233878.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233887.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233907.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 6",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.6.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233871.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233879.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233888.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233908.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 7",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.7.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233872.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233880.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233889.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233909.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 8",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.8.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233873.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233881.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233890.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233910.m3u8"
+          }
+        },
+        {
+          "name": "beIN SPORTS 9",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/BeinSport.9.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/269134.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233882.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233891.m3u8",
+            "4K": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/233911.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bein Sport S-8K",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "name": "┃AR┃ BEIN SPORTS 1",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242283.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985045.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "name": "┃AR┃ BEIN SPORTS 2",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242282.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985046.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "name": "┃AR┃ BEIN SPORTS 3",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242281.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985047.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png",
+          "name": "┃AR┃ BEIN SPORTS 4",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242280.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985048.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "name": "┃AR┃ BEIN SPORTS 5",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242279.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985049.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "name": "┃AR┃ BEIN SPORTS 6",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242278.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985050.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "name": "┃AR┃ BEIN SPORTS 7",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242277.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985051.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "name": "┃AR┃ BEIN SPORTS 8",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242276.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985052.m3u8"
+          }
+        },
+        {
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "name": "┃AR┃ BEIN SPORTS 9",
+          "streams": {
+            "Server 1": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/242275.m3u8",
+            "Server 2": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985053.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bein Sport S-AP",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "BEIN SPORTS 1",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985127.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985161.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985188.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
+        },
+        {
+          "name": "BEIN SPORTS 2",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985128.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985162.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985189.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
+        },
+        {
+          "name": "BEIN SPORTS 3",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985129.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985163.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985190.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
+        },
+        {
+          "name": "BEIN SPORTS 4",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985130.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985164.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985191.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
+        },
+        {
+          "name": "BEIN SPORTS 5",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985131.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985165.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985192.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
+        },
+        {
+          "name": "BEIN SPORTS 6",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985132.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985166.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985193.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
+        },
+        {
+          "name": "BEIN SPORTS 7",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985133.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985167.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985194.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"
+        },
+        {
+          "name": "BEIN SPORTS 8",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985134.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985168.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985195.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"
+        },
+        {
+          "name": "BEIN SPORTS 9",
+          "streams": {
+            "4K": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985135.m3u8",
+            "HD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985169.m3u8",
+            "SD": "http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/985196.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"
+        }
+      ]
+    },
+    {
+      "name": "Alwan",
+      "packageLogo": "ضع الرابط هنا",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgft-YbBVKfryJ7vDB1a_D4viDP2EIPYV6mLGhZoz6sJDtdAdtpMU4RWbMFCV0BSbplVgU-eY3IavwxxjIHlvwpi97WnaEFqZ0_WSXkPvp4x8GjRe_EE9km6qx1ru7qE0i9WL0uGcePJgxVrDfsFUpj1drc0nvaThw0jX6s-GBLpmd1fFpnuop82VoRtdQv/s400/alwan.png",
+      "channels": [
+        {
+          "name": "Alwan Sport 1",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738894.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738881.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738875.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 2",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738893.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738880.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738874.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 3",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738892.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738879.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738873.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 4",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738891.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738878.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738872.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 5",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738890.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738877.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738871.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 6",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738889.m3u8",
+            "HD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738876.m3u8",
+            "SD": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738870.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 7",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738888.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 8",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738887.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 9",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738886.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Sport 10",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738885.m3u8"
+          }
+        },
+        {
+          "name": "Alwan WWE",
+          "logo": "https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738882.m3u8"
+          }
+        },
+        {
+          "name": "Alwan UFC",
+          "logo": "https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738884.m3u8"
+          }
+        },
+        {
+          "name": "Alwan F1",
+          "logo": "https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738883.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Aflam 1",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738869.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Aflam 2",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738868.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Aflam 3",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738867.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Aflam 4",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738866.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Aghani",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738861.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Alwathaeqye",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738864.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Anime",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738857.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Atfal",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738863.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Bollywood",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738860.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Korea",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738859.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Mosalsalat",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738862.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Mosalsalat+",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738858.m3u8"
+          }
+        },
+        {
+          "name": "Alwan Turkey",
+          "logo": "https://alwansports.com/wp-content/uploads/2026/07/alwan-sport.png",
+          "streams": {
+            "4K": "http://beta.smart-demo.xyz:80/live/0273638y/be864848/738865.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kurd Sport",
+      "packageLogo": "https://thumbs.dreamstime.com/b/flag-kurdistan-flag-kurdistan-illustration-grunge-style-154455977.jpg",
+      "logo": "https://thumbs.dreamstime.com/b/flag-kurdistan-flag-kurdistan-illustration-grunge-style-154455977.jpg",
+      "channels": [
+        {
+          "name": "AVA Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752032.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752031.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/AVA_Sport.png"
+        },
+        {
+          "name": "Duhok Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321358.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/987104.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/Duhok_Sport.png"
+        },
+        {
+          "name": "NRT Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/207166.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/752090.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/NRT_SPORT.png"
+        },
+        {
+          "name": "Reng Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/108463.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/106139.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/Rang_Sport.png"
+        },
+        {
+          "name": "Kurdistan Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/74767.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/398946.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/kurdistan_sport.png"
+        },
+        {
+          "name": "ASO Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/108471.m3u8",
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/106144.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/Aso_Sport.png"
+        },
+        {
+          "name": "MMN Sport",
+          "streams": {
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/33300.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/MMN.png"
+        },
+        {
+          "name": "MTV Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/717388.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/M_Sport.png"
+        },
+        {
+          "name": "Dasinya Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321354.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/Dasinya_Sport.png"
+        },
+        {
+          "name": "Sima Sport",
+          "streams": {
+            "4K": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/321395.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/Sima_Sport.png"
+        },
+        {
+          "name": "Zaxo Sport",
+          "streams": {
+            "HD": "http://familyyadgar.com:8080/live/BABXSBSHSHSH/xVFTNPE8xA/427838.m3u8"
+          },
+          "logo": "https://familyappstore.com/uploads/family/kurdish_sport/ZAXO_Sport.png"
+        }
+      ]
+    },
+    {
+      "name": "Solo Sport",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "SOLO 1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238265.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238273.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238281.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238289.m3u8"
+          }
+        },
+        {
+          "name": "SOLO 2",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238266.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238274.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238282.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238290.m3u8"
+          }
+        },
+        {
+          "name": "SOLO 3",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238267.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238275.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238283.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238291.m3u8"
+          }
+        },
+        {
+          "name": "SOLO 4",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238268.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238276.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238284.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238292.m3u8"
+          }
+        },
+        {
+          "name": "SOLO 5",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "SD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238269.m3u8",
+            "HD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238277.m3u8",
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238285.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238293.m3u8"
+          }
+        },
+        {
+          "name": "SOLO F1",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238286.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238294.m3u8"
+          }
+        },
+        {
+          "name": "SOLO WWE",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238288.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238296.m3u8"
+          }
+        },
+        {
+          "name": "SOLO UFC",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "FHD": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238287.m3u8",
+            "HEVC": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/238295.m3u8"
+          }
+        },
+        {
+          "name": "SOLO HDR (HLG)",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "HDR (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239610.m3u8"
+          }
+        },
+        {
+          "name": "SOLO HDR _ (HLG)",
+          "logo": "http://pro.netmos.ovh:6051/img/tsawer/Beinsport/solo.sports.png",
+          "streams": {
+            "HDR (HLG)": "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/239611.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fajr Channels",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "الفجر 1",
+          "streams": {
+            "HD": "http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/70414"
+          }
+        },
+        {
+          "name": "الفجر 2",
+          "streams": {
+            "HD": "http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/70416"
+          }
+        },
+        {
+          "name": "الفجر 3",
+          "streams": {
+            "HD": "http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148174"
+          }
+        },
+        {
+          "name": "الفجر 4",
+          "streams": {
+            "HD": "http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148178"
+          }
+        },
+        {
+          "name": "الفجر 5",
+          "streams": {
+            "HD": "http://legendking.net:8080/solaymanezakaria/RpWgR2xqEjZITdw/148175"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Thmanyah",
+      "packageLogo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+      "channels": [
+        {
+          "name": "Thmanyah 1",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217882.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217879.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 2",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217883.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217880.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 3",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217884.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217881.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 4",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240708.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240712.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 5",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240709.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240713.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 6",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240710.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240714.m3u8"
+          }
+        },
+        {
+          "name": "Thmanyah 7",
+          "logo": "https://assets-news.asharq.com/images/articles/416x312/4-3/0K7mkuD066_1705471397.jpg",
+          "streams": {
+            "720": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240711.m3u8",
+            "1080": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/240715.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "الدوري الإيطالي+الألماني",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "StarzPlay Sports 1",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363674.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363647.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363677.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"
+        },
+        {
+          "name": "StarzPlay Sports 2",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363675.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363648.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363678.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"
+        },
+        {
+          "name": "StarzPlay Sports 3",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/398662.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363649.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/Starzplay_Sport.png"
+        },
+        {
+          "name": "Shasha Sport 1",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/933626.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/933627.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/933628.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"
+        },
+        {
+          "name": "Shasha Sport 2",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/934200.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/934201.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/934202.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"
+        },
+        {
+          "name": "Shasha Sport 3",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/969586.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/969587.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/969588.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/Arabic_Sports/shasha_TV.png"
+        },
+        {
+          "name": "AD Sport Asia 1",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/368743.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/368744.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/372058.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/AD_Sport_ASIA_1.png"
+        },
+        {
+          "name": "AD Sport Asia 2",
+          "streams": {
+            "4K": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/368745.m3u8",
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/368746.m3u8",
+            "SD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/372059.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/AD_Sport_ASIA_2.png"
+        },
+        {
+          "name": "StarzPlay CRLife 1",
+          "streams": {
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/392242.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/Starzplay_CRlife_1.png"
+        },
+        {
+          "name": "StarzPlay CRLife 2",
+          "streams": {
+            "HD": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/392244.m3u8"
+          },
+          "logo": "https://safiafamily.com/uploads/family/starzPlay/Starzplay_CRlife_2.png"
+        },
+        {
+          "name": "Bundesliga Shahid 1",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217887.m3u8"
+          }
+        },
+        {
+          "name": "Bundesliga Shahid 2",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217888.m3u8"
+          }
+        },
+        {
+          "name": "Bundesliga Shahid 3",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217889.m3u8"
+          }
+        },
+        {
+          "name": "Bundesliga Shahid 4",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217890.m3u8"
+          }
+        },
+        {
+          "name": "Bundesliga Shahid 5",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217892.m3u8"
+          }
+        },
+        {
+          "name": "Bundesliga Shahid 6",
+          "logo": "http://img.paliptv.com/pic.israel/11/Bundesliga.png",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/217893.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "MBC GROUP",
+      "packageLogo": "ضع الرابط هنا",
+      "channels": [
+        {
+          "name": "MBC 1",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215470.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215483.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad75925075.jpg"
+        },
+        {
+          "name": "MBC 2",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215471.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215484.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad7caada74.jpg"
+        },
+        {
+          "name": "MBC 3",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215472.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215485.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad7e28814b.jpg"
+        },
+        {
+          "name": "MBC 4",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215473.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215486.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad7f3c7f4c.jpg"
+        },
+        {
+          "name": "MBC 5",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215474.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215487.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad80d20f00.jpg"
+        },
+        {
+          "name": "MBC Masr Drama",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215498.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad838ceeab.jpg"
+        },
+        {
+          "name": "MBC DRAMA",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215475.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215488.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad838ceeab.jpg"
+        },
+        {
+          "name": "MBC ACTION",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215476.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215489.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad826e3b4f.jpg"
+        },
+        {
+          "name": "MBC MASR 1",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215477.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215490.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad84caa46f.jpg"
+        },
+        {
+          "name": "MBC MASR 2",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215478.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215491.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad85ea2ca4.jpg"
+        },
+        {
+          "name": "MBC IRAQ",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215479.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215492.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad87613c03.jpg"
+        },
+        {
+          "name": "MBC DRAMA+",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215480.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215493.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad8894245f.jpg"
+        },
+        {
+          "name": "MBC Variety",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215481.m3u8",
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215494.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad8d1acc73.jpg"
+        },
+        {
+          "name": "MBC MAX",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215482.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/67dad8a272a0a.jpg"
+        },
+        {
+          "name": "MBC Bollywood",
+          "streams": {
+            "FHD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215495.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/68e1015438f13.jpg"
+        },
+        {
+          "name": "MBC FM",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215496.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b67500c53.jpg"
+        },
+        {
+          "name": "MBC ELIFE",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215497.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b6a413bb3.jpg"
+        },
+        {
+          "name": "Rotana Aflam +",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215500.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b6ebd12fc.jpg"
+        },
+        {
+          "name": "Rotana M+",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215501.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b700a320c.jpg"
+        },
+        {
+          "name": "Rotana Kids",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215502.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b715520eb.jpg"
+        },
+        {
+          "name": "Rotana +",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215503.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b73bc4764.jpg"
+        },
+        {
+          "name": "Rotana Cinema +US",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215504.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b752a7960.jpg"
+        },
+        {
+          "name": "Rotana Cinema +FR",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215505.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b752a7960.jpg"
+        },
+        {
+          "name": "Diseny",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215506.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b7713a001.jpg"
+        },
+        {
+          "name": "Diseny Jr",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215507.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6bb0f45515.jpg"
+        },
+        {
+          "name": "STC SPORT 1",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215508.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "STC SPORT 2",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215509.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "STC TV Cinema",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215510.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "Stc Kids",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215511.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "STC Family",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215512.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "STC Drama",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215513.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baeba5c5d.jpg"
+        },
+        {
+          "name": "Reel PX Action",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215514.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"
+        },
+        {
+          "name": "Reel PX Family",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215515.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"
+        },
+        {
+          "name": "Reel PX UNLIMITED",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215516.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6bace196c8.jpg"
+        },
+        {
+          "name": "Nature Time",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215517.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6bab958fd9.jpg"
+        },
+        {
+          "name": "TIJI",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215518.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6baa80d256.jpg"
+        },
+        {
+          "name": "GULI BIL ARABIC",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215519.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6ba8fd4633.jpg"
+        },
+        {
+          "name": "FilmBox ART HOUSE",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215520.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6ba7a973fd.jpg"
+        },
+        {
+          "name": "Asili Wahasri",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215521.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6ba652694a.jpg"
+        },
+        {
+          "name": "FIGHT NETWORK",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215522.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6ba499d719.jpg"
+        },
+        {
+          "name": "FIGHT BOX",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215523.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6ba2e73ff3.jpg"
+        },
+        {
+          "name": "360 Tunebox",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215524.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b9fe32c57.jpg"
+        },
+        {
+          "name": "Top Gear",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215525.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b9df42a35.jpg"
+        },
+        {
+          "name": "TDC",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215526.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b9ce7bdb4.jpg"
+        },
+        {
+          "name": "ZooMoo",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215527.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b9883f75b.jpg"
+        },
+        {
+          "name": "Gametoon",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215528.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b972dedab.jpg"
+        },
+        {
+          "name": "Motorvision",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215529.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b95236a4f.jpg"
+        },
+        {
+          "name": "Thaqafeyyah",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215530.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b92628393.jpg"
+        },
+        {
+          "name": "TRACE URBAN",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215531.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b90c25e80.jpg"
+        },
+        {
+          "name": "TRACE Sport Stars",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215532.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b8f84f135.jpg"
+        },
+        {
+          "name": "Asharq Documentary",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215533.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b8dc90374.jpg"
+        },
+        {
+          "name": "AWE",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215534.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b8c4a3c1f.jpg"
+        },
+        {
+          "name": "Fashiontv",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215535.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b8b247795.jpg"
+        },
+        {
+          "name": "HORSE",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215536.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b89c3d95f.jpg"
+        },
+        {
+          "name": "Travel Xp",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215537.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b88b50d1f.jpg"
+        },
+        {
+          "name": "Insighttv",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215538.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b875ad092.jpg"
+        },
+        {
+          "name": "Duck",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215539.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b860058f5.jpg"
+        },
+        {
+          "name": "Thekhayal",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215540.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b84bae5a2.jpg"
+        },
+        {
+          "name": "DRAMA",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215541.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b8324b869.jpg"
+        },
+        {
+          "name": "StarzPlay Series",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215542.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"
+        },
+        {
+          "name": "StarzPlay Crime",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215543.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"
+        },
+        {
+          "name": "StarzPlay Comedy",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215544.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"
+        },
+        {
+          "name": "StarzPlay Action",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215545.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b80ebb126.jpg"
+        },
+        {
+          "name": "ADB",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215546.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b7f8e0a22.jpg"
+        },
+        {
+          "name": "24 SPORT KSA",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215547.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b7b9d9ee9.jpg"
+        },
+        {
+          "name": "Smart Zone",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215548.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b7aa950af.jpg"
+        },
+        {
+          "name": "Kidz Zone Max",
+          "streams": {
+            "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215549.m3u8"
+          },
+          "logo": "http://img.paliptv.com/logo/uploads/66f6b797731e7.jpg"
+        }
+      ]
+    }
+  ],
+  "movies": [],
+  "series": [
+    {
+      "name": "ليل البنفسج",
+      "items": [
+        {
+          "name": "ليل البنفسج",
+          "seasons": [
+            {
+              "name": "الموسم الثاني",
+              "episodes": [
+                {
+                  "name": "الحلقة الأولى - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E01.mp4"
+                },
+                {
+                  "name": "الحلقة الثانية - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E02.mp4"
+                },
+                {
+                  "name": "الحلقة الثالثة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E03.mp4"
+                },
+                {
+                  "name": "الحلقة الرابعة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E04.mp4"
+                },
+                {
+                  "name": "الحلقة الخامسة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E05.mp4"
+                },
+                {
+                  "name": "الحلقة السادسة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E06.mp4"
+                },
+                {
+                  "name": "الحلقة السابعة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E07.mp4"
+                },
+                {
+                  "name": "الحلقة الثامنة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E08.mp4"
+                },
+                {
+                  "name": "الحلقة التاسعة - الموسم الثاني",
+                  "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E09.mp4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matches": [],
+  "xtream": {
+    "name": "Xtream 1",
+    "enabled": true,
+    "url": "http://1.sharkpro.ink:80",
+    "username": "6470135317",
+    "password": "2880249323"
+  },
+  "xtreams": []
+}
