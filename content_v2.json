@@ -109,7 +109,7 @@
           "name": "BEIN SPORTS 9",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437330.m3u8",
+            "4K": "https://uruk.optikl.ink/ostora/main.php?id=156588&cat=7193",
             "RAW": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437348.m3u8",
             "HD": "http://cf-dana.com:8080/live/250abbc3c/8c6afb9de/437339.m3u8"
           }
