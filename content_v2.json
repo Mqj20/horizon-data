@@ -7,8 +7,8 @@
     "apkUrl": "",
     "notes": "",
     "com.horizon.tv": {
-      "version": 29932464,
-      "minVersion": 29932464,
+      "version": 29931821,
+      "minVersion": 29931821,
       "apkUrl": "https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonTV.apk",
       "notes": "نسخة جديدة جاهزة، ثبّتها للمتابعة."
     },
@@ -608,137 +608,113 @@
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "BEIN SPORTS 1",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "name": "BeIN SPORTS News",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1319.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1316.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1313.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1427.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://zoo6.zoomcinder.shop/pages/vnhqqevlfmnd/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://zoo6.zoomcinder.shop/",
-            "Server 6": "https://max7.maxandroidpc.shop/hd/nsscuacuynkn/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://max7.maxandroidpc.shop/",
-            "Server 7": "https://ult11.ultrabuildossoftstarsfeed.shop/fk/tglijouqbjfe/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult11.ultrabuildossoftstarsfeed.shop/",
-            "Server 8": "https://cp11.adabmedia.com/hls2/bein1.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 9": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 10": "https://ylp.akhbarnewscdn.store/cdn/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 11": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 12": "https://ylp.akhbarnewscdn.store/cdn/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 13": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 14": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 15": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/1bein1/?serv=1&Origin=https://pl.matchlivehd.com",
-            "Server 16": "https://cp11.adabmedia.com/hls2/bein1.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 17": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/1bein1/?serv=1&Origin=https://pl.matchlivehd.com",
-            "Server 18": "https://cp11.adabmedia.com/hls2/bein1.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 19": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 20": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/1bein1/?serv=1&Origin=https://pl.matchlivehd.com",
-            "Server 21": "https://cp11.adabmedia.com/hls2/bein1.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 22": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 23": "https://vg162.adcdsd123321.shop/7.m3u8|User-Agent=Mozilla"
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112762.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/443755.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497109.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/443753.m3u8",
+            "SD": "http://asmr4k.world:8080/live/7311109389/8382009290/440071.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 2",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "name": "BeIN SPORTS 1",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1328.css?x=/hls|User-Agent=OSCARTV2021",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1325.css?x=/hls|User-Agent=OSCARTV2021",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1538.css?x=/hls|User-Agent=OSCARTV2021",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1322.css?x=/hls|User-Agent=OSCARTV2021",
-            "Server 5": "https://sup8.superfastnet.cyou/sd/gqhjxfanbbqb/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://sup8.superfastnet.cyou/",
-            "Server 6": "https://max7.maxcontentdataios.shop/hd/drjtgjfgjvtb/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://max7.maxcontentdataios.shop/",
-            "Server 7": "https://tur11.turboapistorage.shop/fk/vbyaqnqktrio/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://tur11.turboapistorage.shop/",
-            "Server 8": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 9": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 10": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 11": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 12": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/?smart_play=55aa55432224051a3037bbf8&Origin=https://pl.matchlivehd.com",
-            "Server 13": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/?smart_play=55aa55432224051a3037bbf8&Origin=https://pl.matchlivehd.com",
-            "Server 14": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-            "Server 15": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/?smart_play=55aa55432224051a3037bbf8&Origin=https://pl.matchlivehd.com",
-            "Server 16": "https://ylp2.akhbarnewscdn.store/cdn/live2/master.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112764.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370010.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497111.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369967.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540662.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
         },
         {
-          "name": "BEIN SPORTS 3",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "name": "BeIN SPORTS 2",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1337.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1334.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1331.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1433.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://ult9.ultraandroidstarsmoonfreebuild.shop/sd2/dbovlgagegqp/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult9.ultraandroidstarsmoonfreebuild.shop/",
-            "Server 6": "https://max7.maxcontentios.shop/hd/badafmbewgpi/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://max7.maxcontentios.shop/",
-            "Server 7": "https://tur11.turboapistorage.shop/fk/wawrkbgvilhz/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://tur11.turboapistorage.shop/",
-            "Server 8": "https://tur11.turboapistorage.shop/fk/wawrkbgvilhz/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://tur11.turboapistorage.shop/",
-            "Server 9": "https://k3.baranewssumsel.online/hls/kora3/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein3/?serv=1&Origin=https://pl.matchlivehd.com",
-            "Server 10": "https://k3.baranewssumsel.online/hls/kora3/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein3/?serv=1&Origin=https://pl.matchlivehd.com",
-            "Server 11": "https://k3.baranewssumsel.online/hls/kora3/480p/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein3/?serv=1&Origin=https://pl.matchlivehd.com"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112766.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370011.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497112.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369968.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540663.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
         },
         {
-          "name": "BEIN SPORTS 5",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "name": "BeIN SPORTS 3",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1346.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1343.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1340.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1448.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://ult9.ultrahardsoftstarsfeedmoonandroid.shop/sd2/flwphkrdgcts/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult9.ultrahardsoftstarsfeedmoonandroid.shop/",
-            "Server 6": "https://sup7.superdatanet.cfd/hd/aqqoguffckvr/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://sup7.superdatanet.cfd/",
-            "Server 7": "https://tur11.turboapistorage.shop/fk/hjpzhlxiwjom/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://tur11.turboapistorage.shop/",
-            "Server 8": "https://ult9.ultraossoftstarsfeedmoon.shop/sd2/flwphkrdgcts/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult9.ultraossoftstarsfeedmoon.shop/",
-            "Server 9": "https://k3.baranewssumsel.online/hls/kora4/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein4/?serv=2&Origin=https://pl.matchlivehd.com",
-            "Server 10": "https://k3.baranewssumsel.online/hls/kora4/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein4/?serv=2&Origin=https://pl.matchlivehd.com",
-            "Server 11": "https://k3.baranewssumsel.online/hls/kora4/index.m3u8|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://pl.matchlivehd.com/albaplayer/bein4/?serv=2&Origin=https://pl.matchlivehd.com"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112768.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370012.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497113.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369969.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/555346.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
         },
         {
-          "name": "BEIN SPORTS 6",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "name": "BeIN SPORTS 4",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1364.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1361.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1358.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1556.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://ult8.ultraiosmoonhardsoftstars.shop/sd/ybzklcuvhbkk/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult8.ultraiosmoonhardsoftstars.shop/",
-            "Server 6": "https://sup7.superdatanet.cfd/hd/iimiqmudzxma/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://sup7.superdatanet.cfd/",
-            "Server 7": "https://tur11.turboapistorage.shop/fk/bvujsffyvypl/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://tur11.turboapistorage.shop/"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112770.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370013.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497114.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369970.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540665.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
         },
         {
-          "name": "BEIN SPORTS 7",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "name": "BeIN SPORTS 5",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1373.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1370.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1367.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1559.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://ult8.ultraiosmoonhardsoftstars.shop/sd/kkqmwzkahpmv/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://ult8.ultraiosmoonhardsoftstars.shop/",
-            "Server 6": "https://sup7.superdatanet.cfd/hd/ywrieicmfwdz/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://sup7.superdatanet.cfd/"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112772.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370014.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497115.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369971.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540666.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
         },
         {
-          "name": "BEIN SPORTS 8",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "name": "BeIN SPORTS 6",
           "streams": {
-            "Server 1": "https://aid8.aidatacenter.cyou/sd/cibfcyosnhzy/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://aid8.aidatacenter.cyou/",
-            "Server 2 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1382.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1379.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1376.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1562.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 6": "https://sup7.superdatanet.cfd/hd/njxijmrchvel/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://sup7.superdatanet.cfd/"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112774.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370015.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497116.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369972.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540667.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
         },
         {
-          "name": "BEIN SPORTS 9",
-          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "name": "BeIN SPORTS 7",
           "streams": {
-            "Server 1 (1080p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1391.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 2 (720p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1388.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 3 (360p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1385.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 4 (240p)": "http://assets.pushyourcss.world:8080/assets/res2/java2/1565.css?x=/hls|User-Agent=OSCARTV2021&Referer=http://js.newjavalibrary.world:8080/&Cookie=ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-            "Server 5": "https://max9.maxdataandroid.shop/malasp2/wpzvcejduqli/index.html|User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&Referer=https://max9.maxdataandroid.shop/"
-          }
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112776.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370016.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497117.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369973.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540668.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"
+        },
+        {
+          "name": "BeIN SPORTS 8",
+          "streams": {
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112778.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370017.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497118.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369974.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540669.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"
+        },
+        {
+          "name": "BeIN SPORTS 9",
+          "streams": {
+            "HEVC": "http://asmr4k.world:8080/live/7311109389/8382009290/1112780.m3u8",
+            "8K": "http://asmr4k.world:8080/live/7311109389/8382009290/370018.m3u8",
+            "4K": "http://asmr4k.world:8080/live/7311109389/8382009290/497119.m3u8",
+            "HD": "http://asmr4k.world:8080/live/7311109389/8382009290/369975.m3u8",
+            "Low": "http://asmr4k.world:8080/live/7311109389/8382009290/540670.m3u8"
+          },
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"
         }
       ]
     },
@@ -1971,10 +1947,10 @@
   "matches": [],
   "xtream": {
     "name": "SharkPro",
-    "host": "http://1.sharkpro.ink:80",
+    "host": "http://1.sharkpro.ink",
     "username": "6470135317",
     "password": "2880249323",
-    "playerApi": "http://1.sharkpro.ink:80/player_api.php",
+    "playerApi": "http://1.sharkpro.ink/player_api.php",
     "seriesCategoriesAction": "get_series_categories",
     "actions": {
       "seriesCategories": "get_series_categories",
