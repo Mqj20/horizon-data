@@ -7,8 +7,8 @@
     "apkUrl": "",
     "notes": "",
     "com.horizon.tv": {
-      "version": 29932515,
-      "minVersion": 29932515,
+      "version": 29931821,
+      "minVersion": 29931821,
       "apkUrl": "https://github.com/Mqj20/horizon-releases/releases/download/latest/HorizonTV.apk",
       "notes": "نسخة جديدة جاهزة، ثبّتها للمتابعة."
     },
@@ -1938,6 +1938,616 @@
             "HD": "http://paliptv.com/live/MnlzW7tnTE6X5YU/RP1dM9CIPi1/215549.m3u8"
           },
           "logo": "http://img.paliptv.com/logo/uploads/66f6b797731e7.jpg"
+        }
+      ]
+    },
+    {
+      "name": "سيرفر البث الاحتياطي",
+      "packageLogo": "ضع الرابط هنا",
+      "logo": null,
+      "overlay": null,
+      "channels": [
+        {
+          "name": "beIN SPORTS 1",
+          "streams": {
+            "720p": "https://mywebsite1.pushyourcss2.world/ch9/1080p.m3u8",
+            "244p": "https://mywebsite1.pushyourcss2.world/ch8/1080p.m3u8",
+            "Nm": "https://mywebsite1.pushyourcss2.world/ch25/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
+        },
+        {
+          "name": "beIN SPORTS 2",
+          "streams": {
+            "SD1": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652373?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "720p": "https://mywebsite1.pushyourcss2.world/ch15/1080p.m3u8",
+            "HD": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652334?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "244p": "https://mywebsite1.pushyourcss2.world/ch12/1080p.m3u8",
+            "HD1": "https://mywebsite1.pushyourcss2.world/ch13/1080p.m3u8",
+            "Nm": "https://mywebsite1.pushyourcss2.world/ch14/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
+        },
+        {
+          "name": "beIN SPORTS 3",
+          "streams": {
+            "720p": "https://mywebsite1.pushyourcss2.world/ch19/1080p.m3u8",
+            "HD": "https://mywebsite1.pushyourcss2.world/ch17/1080p.m3u8",
+            "244p": "https://mywebsite1.pushyourcss2.world/ch16/1080p.m3u8",
+            "Nm": "https://mywebsite1.pushyourcss2.world/ch18/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
+        },
+        {
+          "name": "beIN SPORTS 4",
+          "streams": {
+            "SD": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652353?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "SD2": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652375?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "720p": "https://mywebsite1.pushyourcss2.world/ch23/1080p.m3u8",
+            "HD": "https://mywebsite1.pushyourcss2.world/ch21/1080p.m3u8",
+            "244p": "https://mywebsite1.pushyourcss2.world/ch20/1080p.m3u8",
+            "Nm": "https://mywebsite1.pushyourcss2.world/ch22/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
+        },
+        {
+          "name": "beIN SPORTS 5",
+          "streams": {
+            "Kt SD": "https://website.ahmidiraq100.store/ch96/360p.m3u8",
+            "SD": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652376?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "SD solo": "http://a.norzro.cfd/live/8667593288/2505245402/834424.m3u8",
+            "720p": "http://a.norzro.cfd/live/8667593288/2505245402/212342.m3u8",
+            "HD": "https://website.ahmidiraq100.store/ch101/720p.m3u8",
+            "HD F": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652354?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "AP": "https://website.ahmidiraq100.store/ch143/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
+        },
+        {
+          "name": "beIN SPORTS 6",
+          "streams": {
+            "Kt sd": "https://website.ahmidiraq100.store/ch49.m3u8",
+            "SD AP": "https://website.ahmidiraq100.store/ch145/480p.m3u8",
+            "FHD": "http://premium2.ottpro2.org/live/alexandre/5939369/78383.m3u8",
+            "Kt FHD": "https://website.ahmidiraq100.store/ch50.m3u8",
+            "AP": "https://website.ahmidiraq100.store/ch144/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
+        },
+        {
+          "name": "beIN SPORTS 7",
+          "streams": {
+            "HD 1": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652356?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "FHD": "http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/677000.ts",
+            "4k": "http://core.itsall.pro/megapeer/PQubhxj8KGGKSLPAKS/261629",
+            "8K": "http://mag.tiger-ott.net/live/TN78EZ/9NPKXL/1030242.ts"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"
+        },
+        {
+          "name": "beIN SPORTS 8",
+          "streams": {
+            "720p": "http://sult-vo.xyz/live/4695970483192186/4695970483192186/3059.m3u8",
+            "Kt HD": "https://website.ahmidiraq100.store/ch75.m3u8",
+            "1920p": "https://website.ahmidiraq100.store/ch73/1080p.m3u8"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"
+        },
+        {
+          "name": "beIN SPORTS 9",
+          "streams": {
+            "Kt SD": "https://website.ahmidiraq100.store/ch132/480p.m3u8",
+            "SD": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652380?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "HD": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652358?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "Kt HD": "https://website.ahmidiraq100.store/ch131/720p.m3u8",
+            "4k": "http://core.itsall.pro/megapeer/PQubhxj8KGGKSLPAKS/261631",
+            "MN": "http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/677083.ts"
+          },
+          "category": "قنوات beIN SPORTS",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"
+        },
+        {
+          "name": "بين الاخبارية",
+          "streams": {
+            "Server 1": "https://mywebsite1.pushyourcss2.world/ch24/1080p.m3u8",
+            "KT Extension 1": "http://sult-vo.xyz/live/4695970483192186/4695970483192186/237540.m3u8",
+            "KT Extension 2": "http://sult-vo.xyz/live/4695970483192186/4695970483192186/237541.m3u8",
+            "KT Extension 3": "http://sult-vo.xyz/live/4695970483192186/4695970483192186/173442.m3u8"
+          },
+          "category": "قنوات beIN SPORTS"
+        },
+        {
+          "name": "الوان 1",
+          "streams": {
+            "HD": "https://mywebsite1.pushyourcss2.world/ch3/1080p.m3u8",
+            "+4k": "https://mywebsite1.pushyourcss2.world/ch11/1080p.m3u8",
+            "4k": "https://mywebsite1.pushyourcss2.world/ch10/1080p.m3u8"
+          },
+          "category": "قنوات الوان"
+        },
+        {
+          "name": "الوان 2",
+          "streams": {
+            "HD": "https://mywebsite1.pushyourcss2.world/ch4/1080p.m3u8"
+          },
+          "category": "قنوات الوان"
+        },
+        {
+          "name": "الوان 3",
+          "streams": {
+            "HD": "https://mywebsite1.pushyourcss2.world/ch5/1080p.m3u8"
+          },
+          "category": "قنوات الوان"
+        },
+        {
+          "name": "الوان 4",
+          "streams": {
+            "HD": "https://mywebsite1.pushyourcss2.world/ch6/1080p.m3u8"
+          },
+          "category": "قنوات الوان"
+        },
+        {
+          "name": "الوان 5",
+          "streams": {
+            "SD": "https://mywebsite1.pushyourcss2.world/ch7/1080p.m3u8"
+          },
+          "category": "قنوات الوان"
+        },
+        {
+          "name": "الفجر  1",
+          "streams": {
+            "h.264": "https://blcco.linkip.org/live/1114_.m3u8"
+          },
+          "category": "قنوات الفجر"
+        },
+        {
+          "name": "الفجر  2",
+          "streams": {
+            "FHD": "https://blcco.linkip.org/live/1113_.m3u8"
+          },
+          "category": "قنوات الفجر"
+        },
+        {
+          "name": "الفجر  3",
+          "streams": {
+            "FHD": "https://website.ahmidiraq100.store/ch58/1080p.m3u8"
+          },
+          "category": "قنوات الفجر"
+        },
+        {
+          "name": "الفجر  4",
+          "streams": {
+            "FHD": "https://website.ahmidiraq100.store/ch59/1080p.m3u8"
+          },
+          "category": "قنوات الفجر"
+        },
+        {
+          "name": "الفجر  5",
+          "streams": {
+            "FHD": "https://website.ahmidiraq100.store/ch60/1080p.m3u8"
+          },
+          "category": "قنوات الفجر"
+        },
+        {
+          "name": "ابو ضبي 1",
+          "streams": {
+            "FHD": "http://premium2.ottpro2.org/live/alexandre/5939369/212461.m3u8",
+            "متعدد إنترنت ضعيف": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/Abu_Dhabi_Sports_1_HD/DASH/Abu_Dhabi_Sports_1_HD.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ابو ضبي 2",
+          "streams": {
+            "Multi": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/Abu_Dhabi_Sports_2_HD/DASH/Abu_Dhabi_Sports_2_HD.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "دبي الرياضية 1",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DBSH/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "دبي الرياضية 2",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DBS2/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "البحرين SPORT 1",
+          "streams": {
+            "P1": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "البحرين SPORT 2",
+          "streams": {
+            "P1": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "الكويت SPORT 1",
+          "streams": {
+            "P1": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "عمان الرياضية",
+          "streams": {
+            "P1": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b900000.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "الشارقة الرياضية",
+          "streams": {
+            "Multi": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/SHS/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ثمانية 1",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ثمانية 2",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ثمانية 3",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "mbc action",
+          "streams": {
+            "Multi": "https://ev-fast-mpd.starzplayarabia.com/live/eds/MBC_Action_HD/DASH/MBC_Action_HD.mpd",
+            "Multi 2": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/MBAH/wv-pr/manifest.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ON TIME SPORTS 1",
+          "streams": {
+            "HD": "http://asmr4k.world:8080/live/8996532456/79066424456/447069.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ON TIME SPORTS 2",
+          "streams": {
+            "HD": "http://asmr4k.world:8080/live/8996532456/79066424456/447071.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "العراقية الرياضية",
+          "streams": {
+            "1080p": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+            "Server kt": "https://bloc.xmax1tv.com/live/6.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "KSA SPORTS 1",
+          "streams": {
+            "Multi": "https://ev-tcn-dxb-cdn.aws.playco.com/live/eds/KSA_Sports1_HD/DASH/KSA_Sports1_HD.mpd"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "الاردن الرياضية",
+          "streams": {
+            "Server 1": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8"
+          },
+          "category": "AD SPORTS"
+        },
+        {
+          "name": "ستاربلاي 1",
+          "streams": {
+            "Multi": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ADSP1/wv-pr/manifest.mpd"
+          },
+          "category": "الدوري الايطالي"
+        },
+        {
+          "name": "ستاربلاي 2",
+          "streams": {
+            "Multi": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ADSP2/wv-pr/manifest.mpd",
+            "تيست": "https://scorezone.fun/api/AboAli/Alabody/3ailtna/script/gn/tv/live/play.m3u8?r=1&cat=bein&ci=23&si=1"
+          },
+          "category": "الدوري الايطالي"
+        },
+        {
+          "name": "شاهد 1",
+          "streams": {
+            "Server 1": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd"
+          },
+          "category": "قنوات شاهد"
+        },
+        {
+          "name": "شاهد 2",
+          "streams": {
+            "Server 2": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
+            "تجريبي": "https://prod-fastly-eu-central-1.video.pscp.tv/Transcoding/v1/hls/FimcX6ZY4Gcw2ayxb2dws5YtYXQTTEWN2zzcd9E9SE-kpRD3mMpxkLe7rizwHCir5ZIOSs4gwAPMw4y-Je-iVQ/non_transcode/eu-central-1/periscope-replay-direct-prod-eu-central-1-private/st_master_dynamic_highlatency.m3u8?type=live"
+          },
+          "category": "قنوات شاهد"
+        },
+        {
+          "name": "شاهد 3",
+          "streams": {
+            "Server 1": "https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd"
+          },
+          "category": "قنوات شاهد"
+        },
+        {
+          "name": "شاهد 4",
+          "streams": {
+            "Server 1": "https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd"
+          },
+          "category": "قنوات شاهد"
+        },
+        {
+          "name": "شاهد 5",
+          "streams": {
+            "Server 1": "https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd"
+          },
+          "category": "قنوات شاهد"
+        },
+        {
+          "name": "الكأس 1",
+          "streams": {
+            "الكتلان": "https://alkass.ahmidiraq100.store/channel_1.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 2",
+          "streams": {
+            "الكتلان": "https://alkass.ahmidiraq100.store/channel_2.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 3",
+          "streams": {
+            "الكتلان": "https://alkass.ahmidiraq100.store/channel_3.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 4",
+          "streams": {
+            "الكتلان": "https://alkass.ahmidiraq100.store/channel_4.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 5",
+          "streams": {
+            "MULTY": "https://k.kianezidi1.workers.dev/five.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 6",
+          "streams": {
+            "Multi": "https://k.kianezidi1.workers.dev/six.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 7",
+          "streams": {
+            "MULTY": "https://k.kianezidi1.workers.dev/seven.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "الكأس 8",
+          "streams": {
+            "P8": "https://website.ahmidiraq100.store/ch72/720p.m3u8"
+          },
+          "category": "قنوات الكأس"
+        },
+        {
+          "name": "MBC 3",
+          "streams": {
+            "MBC 3": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "سبيستون",
+          "streams": {
+            "سبيستون": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "كراميش",
+          "streams": {
+            "Server 1": "http://bouygues-cdn.r1v.us:8080/live/d49dc02ec79b/k5cfhnm1/237015.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "طيور الجنة",
+          "streams": {
+            "طيور الجنة": "http://maveniptv.tv:2095/mar42309225/7440865225/10825.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "ماجد",
+          "streams": {
+            "ماجد": "http://maveniptv.tv:2095/mar42309225/7440865225/10839.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "طه",
+          "streams": {
+            "Server 1": "http://maveniptv.tv:2095/mar42309225/7440865225/10826.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "بيبي شارك",
+          "streams": {
+            "بيبي شارك": "http://tot.mvo25.in/live/8454745cdsdw/8455144xsfdd/10834.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "براعم",
+          "streams": {
+            "براعم": "http://tot.mvo25.in/live/8454745cdsdw/8455144xsfdd/10821.m3u8"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "Pink Panther 1",
+          "streams": {
+            "Pink Panther 1": "http://max-pro.vip:2052/18885076681336/14648237268240/193316"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "kids music",
+          "streams": {
+            "kids music": "http://max-pro.vip:2052/18885076681336/14648237268240/193344"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "Spongbob 1",
+          "streams": {
+            "Spongbob 1": "http://max-pro.vip:2052/18885076681336/14648237268240/193383"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "عدنان ولينا",
+          "streams": {
+            "عدنان ولينا": "http://max-pro.vip:2052/18885076681336/14648237268240/192684"
+          },
+          "category": "kids"
+        },
+        {
+          "name": "الجزيرة مباشر",
+          "streams": {
+            "MULTY": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+            "Server 1": "https://live-hls-web-aja-fa.getaj.net/AJA/02.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "العربية",
+          "streams": {
+            "SERVER 1": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "سكاي نيوز عربية",
+          "streams": {
+            "SERVER 1": "https://stream.skynewsarabia.com/hls/sna.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "فلسطين مباشر",
+          "streams": {
+            "SERVER 1": "https://live.paltodaytv.com/paltv/live/chunklist.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "افاق",
+          "streams": {
+            "SERVER 1": "https://m.dencreak.com/meta/16743.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "UTV",
+          "streams": {
+            "HD": "http://185.191.126.127:8080/live///b0:99:d7:15:88:50/3090914536649669/413623.ts",
+            "SERVER 1": "https://mn-nl.mncdn.com/utviraqi2/64c80359/chunklist.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "اي نيوز",
+          "streams": {
+            "SERVER 1": "https://live.i-news.tv/hls/1/stream.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "DW Arabic",
+          "streams": {
+            "Server 1": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/stream05/streamPlaylist.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "الميادين",
+          "streams": {
+            "Server 1": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "العربي الإخبارية",
+          "streams": {
+            "Server 1": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8?orig=arabic"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "الشرق الإخبارية",
+          "streams": {
+            "Server 1": "https://live-news.asharq.com/asharq.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "المشهد الأخبارية",
+          "streams": {
+            "Server 1": "https://fastly.live.brightcove.com/6385343550112/ap-south-1/6313884884001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWR2d3RnLmVncmVzcy5qYXYzemwiLCJhY2NvdW50X2lkIjoiNjMxMzg4NDg4NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MzEzODg0ODg0MDAxIl0sImp0aSI6IjYzODUzNDM1NTAxMTIifQ.OXCUOblTM-ZkjiyDxPav01or3H6GE5cbGOp1qXlLERk/playlist-hls-dvr.m3u8"
+          },
+          "category": "الأخبارية"
+        },
+        {
+          "name": "العراقية الإخبارية",
+          "streams": {
+            "Server 1": "https://cdn.catiacast.video/abr/78054972db7708422595bc96c6e024ac/playlist.m3u8"
+          },
+          "category": "الأخبارية"
         }
       ]
     }
