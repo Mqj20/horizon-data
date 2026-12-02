@@ -719,106 +719,70 @@
       ]
     },
     {
-      "name": "Bein sport أنترنت ألابراج 🗼",
+      "name": "VIP-S2",
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "BEIN SPORTS 1",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
+          "name": "BEIN SPORTS 1",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275028.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275041.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275074.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275061.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275051.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport1/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 2",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
+          "name": "BEIN SPORTS 2",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275026.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275040.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275073.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275060.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275050.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport2/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 3",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png",
+          "name": "BEIN SPORTS 3",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275027.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275039.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275072.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275059.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275049.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport3/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 4",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png",
+          "name": "BEIN SPORTS 4",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275025.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275038.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275071.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275058.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275048.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport4/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 5",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png",
+          "name": "BEIN SPORTS 5",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275024.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275037.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275070.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275057.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275047.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport5/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 6",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png",
+          "name": "BEIN SPORTS 6",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275023.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275036.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275069.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275056.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275046.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport6/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 7",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png",
+          "name": "BEIN SPORTS 7",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275022.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275035.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275068.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275055.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275045.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport7/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 8",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png",
+          "name": "BEIN SPORTS 8",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275021.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275034.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275067.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275054.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275044.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport8/hd.m3u8"
           }
         },
         {
-          "name": "BEIN SPORTS 9",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png",
+          "name": "BEIN SPORTS 9",
           "streams": {
-            "4K": "http://cf-dana.com:8080/live/khaled81/487650495167/275020.m3u8",
-            "FHD": "http://cf-dana.com:8080/live/khaled81/487650495167/275033.m3u8",
-            "HD": "http://cf-dana.com:8080/live/khaled81/487650495167/275066.m3u8",
-            "SD": "http://cf-dana.com:8080/live/khaled81/487650495167/275053.m3u8",
-            "LOW": "http://cf-dana.com:8080/live/khaled81/487650495167/275043.m3u8"
+            "HD": "http://scorezone.fun/stream/live/score/zone/live_tv_beinsport9/hd.m3u8"
           }
         }
       ]
