@@ -467,76 +467,76 @@
       ]
     },
     {
-      "name": "Bein-Ostora",
+      "name": "بى ان سبورت HD",
       "packageLogo": "ضع الرابط هنا",
       "channels": [
         {
-          "name": "بي ان سبورت 1",
+          "name": "بي ان سبورت 1 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4111&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4111&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png"
         },
         {
-          "name": "بي ان سبورت 2",
+          "name": "بي ان سبورت 2 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4113&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4113&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png"
         },
         {
-          "name": "بي ان سبورت 3",
+          "name": "بي ان سبورت 3 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4115&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4115&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS3.png"
         },
         {
-          "name": "بي ان سبورت 4",
+          "name": "بي ان سبورت 4 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4119&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4119&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS4.png"
         },
         {
-          "name": "بي ان سبورت 5",
+          "name": "بي ان سبورت 5 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4123&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4123&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS5.png"
         },
         {
-          "name": "بي ان سبورت 6",
+          "name": "بي ان سبورت 6 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4126&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4126&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS6.png"
         },
         {
-          "name": "بي ان سبورت 7",
+          "name": "بي ان سبورت 7 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4127&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4127&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS7.png"
         },
         {
-          "name": "بي ان سبورت 8",
+          "name": "بي ان سبورت 8 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=4965&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=4965&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS8.png"
         },
         {
-          "name": "بي ان سبورت 9",
+          "name": "بي ان سبورت 9 HD",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=3961&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=3961&cat=332"
           },
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS9.png"
         },
         {
           "name": "بي ان سبورت اتش دي",
           "streams": {
-            "HD": "https://abody.optikl.ink/osa/main.php?id=87509&cat=332"
+            "HD": "https://abody.optikl.ink/os/main.php?id=87509&cat=332"
           }
         }
       ]
