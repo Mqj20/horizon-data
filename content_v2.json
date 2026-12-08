@@ -21,6 +21,56 @@
   },
   "channels": [
     {
+      "name": "Barcelona vs Man City",
+      "packageLogo": "barcelona_man_city.png",
+      "channels": [
+        {
+          "name": "Barcelona vs Man City",
+          "logo": "barcelona_man_city.png",
+          "streams": {
+            "Server-1": "https://new1.filemavix.cfd/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8",
+            "Server-2": "https://prime-tv.us.ci/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+            "Server-3": "https://prime-tv.us.ci/live/ar/xx/solo/solo_1_hd/index.m3u8",
+            "Server-4": "https://nf-black-ums-watchit-lolo.gg6395264.workers.dev/MTc5Njc4MDU0ODpmOTdiMDRkZDFkNzNlYWEzMjQ0ODViYjYyZWI2ZmQ4MDc2MTk2YmY5ZTk5YTU3NTU2YjBjMzZmOGU4MDA2/1927/75657.json",
+            "Server-5": "https://nf-black-ums-watchit-lolo.gg6395264.workers.dev/MTc5Njc4MDYyMDoyY2ViMjEyZDFjNWFjNGVjZGJjOWE1ODA2ZThhMzc3MzA1NTVmYmNhMGRkY2FhN2I2MDhhNmI1YzcwZWMwZTc3/1927/75657.json",
+            "Server-6": "https://kiv20.kivorivo.shop/pages/cppgafbcjart/index.html",
+            "Server-7": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
+            "Server-8": "https://rap6.rapidbackend.shop/pages/hrbwosnhgmxn/index.html",
+            "Server-9": "https://5blogsimo.linkpc.net/my/111/index.m3u8",
+            "Server-10": "https://late-dew-2cbc.radoupalia.workers.dev/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8"
+          },
+          "serverHeaders": {
+            "Server-4": {
+              "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1"
+            },
+            "Server-5": {
+              "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1"
+            },
+            "Server-6": {
+              "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+              "Referer": "https://kiv20.kivorivo.shop/"
+            },
+            "Server-7": {
+              "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+            },
+            "Server-8": {
+              "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+              "Referer": "https://rap6.rapidbackend.shop/"
+            },
+            "Server-9": {
+              "Referer": "https://11111blogssimo.blogspot.com/p/live1_01381448234.html",
+              "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "Origin": "https://11111blogssimo.blogspot.com"
+            }
+          },
+          "serverLabels": {
+            "Server-4": "FHD",
+            "Server-5": "4K"
+          }
+        }
+      ]
+    },
+    {
       "name": "HorizonTV Sport",
       "packageLogo": "ضع الرابط هنا",
       "logo": "asset:hs_logo_{n}.png",
@@ -2522,7 +2572,7 @@
         {
           "name": "Bein sports 1 دراما لايف",
           "streams": {
-            "HD": "https://cen6.centerfastnet.cfd/pages/hrbwosnhgmxn/index.html"
+            "HD": "https://sup6.superaicenter.cfd/pages/tenmpnclucjd/index.html"
           },
           "headers": {
             "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -2532,10 +2582,10 @@
         {
           "name": "Bein sport 1",
           "streams": {
-            "HD": "https://nf-black-ums-watchit-lolo.gg6395264.workers.dev/MTc5Njc1MDcwNToyNTE4MmJhNzE2NDczMWRmNWM2MTY4YjI2ZDJiMTFiMGM2OTQyNTFiYWU4ZDliNjQzMzhiNDhlNWM4NDI0MTAy/1927/75657.json"
+            "HD": "https://css.searchforcssnow.shop/assets/res2/java2/900252.css"
           },
           "headers": {
-            "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1"
+            "User-Agent": "OSCARTV2021"
           }
         }
       ]
