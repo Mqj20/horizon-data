@@ -26,7 +26,7 @@
       "channels": [
         {
           "name": "Barcelona vs Man City",
-          "logo": "barcelona_man_city.png",
+          "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS2.png",
           "streams": {
             "Server-1": "https://aboud1.cc.cd/live/MAX_Plus_b1/index.m3u8",
             "Server-2": "https://iraqmaxprro.cc.cd/aya/parser_sport_7__parser_sport_7__9/0.m3u8",
