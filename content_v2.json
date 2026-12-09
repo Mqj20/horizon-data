@@ -25,7 +25,7 @@
       "packageLogo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
       "channels": [
         {
-          "name": "Barcelona vs Man City",
+          "name": "Real Madrid vs Arsenal",
           "logo": "http://logo.mypanel.one/logos/LogoEVDTV/BeIN/Sports/beIN_SPORTS1.png",
           "streams": {
             "Server-1": "http://x12.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8",
